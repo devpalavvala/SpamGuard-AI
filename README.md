@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # SpamGuard AI
 
@@ -33,3 +34,7 @@ https://archive.ics.uci.edu/dataset/228/sms+spam+collection
 2. Download and extract the dataset.
 3. Open SpamGuard_AI.ipynb in Jupyter Notebook.
 4. Execute the cells in order.
+
+# SpamGuard-AI
+Machine Learning based Spam Email Detection using Python, NLP and Naive Bayes.
+>>>>>>> a6faadd419c0f8666dff20d8642e55bdf294162d
